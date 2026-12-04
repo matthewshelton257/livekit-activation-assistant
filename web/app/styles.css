@@ -18,7 +18,7 @@ button{font:inherit;cursor:pointer}
 .eyebrow{color:var(--green);margin:0 0 17px;font:600 11px/1.35 var(--mono);text-transform:uppercase;letter-spacing:.14em}
 .eyebrow span,.status i{display:inline-block;width:6px;height:6px;border-radius:50%;background:var(--green);margin-right:7px;vertical-align:2px}
 h1,h2,h3,p{margin-top:0}
-h1{margin-bottom:23px;font-size:clamp(49px,7.2vw,92px);line-height:.96;font-weight:640;letter-spacing:-.082em}
+h1{margin-bottom:23px;font-size:clamp(49px,5.65vw,77px);line-height:.96;font-weight:640;letter-spacing:-.082em}
 h1 em{display:block;color:var(--green);font-style:normal}
 .lede,.section-head>p:last-child{color:var(--muted);max-width:52ch}
 .lede{margin-bottom:29px;font-size:clamp(16px,2vw,19px)}

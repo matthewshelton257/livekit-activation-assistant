@@ -154,7 +154,7 @@ export default function VoiceDemo({ sdkReady, widgetReady }) {
             {phase === 'live' && <button onClick={toggleMute}>{muted ? 'Unmute mic' : 'Mute mic'}</button>}</>}
         {needsAudio && <button onClick={() => session.current?.room.startAudio().catch(() => setMessage('Browser audio could not start.'))}>Enable audio</button>}
       </div>}
-      {widgetReady && <p className="demo-help"><span aria-hidden="true">↘</span> Open the green voice button in the bottom-right corner and allow microphone access.</p>}
+      {widgetReady && <p className="demo-help"><span aria-hidden="true">↘</span> Open the green voice button. If the mic icon is muted, turn it on and allow browser access.</p>}
       {!widgetReady && !useSdk && <p className="demo-help">The voice demo is currently unavailable.</p>}
       {message && <p className="demo-help" role="status">{message}</p>}
       <p className="prompt-title">Try asking</p>
