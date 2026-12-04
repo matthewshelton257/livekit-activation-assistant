@@ -1,0 +1,21 @@
+{
+  "name": "livekit-activation-assistant",
+  "version": "1.0.0",
+  "private": true,
+  "engines": {
+    "node": ">=22"
+  },
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start"
+  },
+  "dependencies": {
+    "livekit-client": "^2.17.0",
+    "livekit-server-sdk": "^2.15.0",
+    "next": "^16.5.0",
+    "react": "^19.2.3",
+    "react-dom": "^19.2.3",
+    "@livekit/protocol": "^1.42.0"
+  }
+}
